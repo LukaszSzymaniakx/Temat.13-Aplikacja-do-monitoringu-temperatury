@@ -1,4 +1,3 @@
-# Temat.13-Aplikacja-do-monitoringu-temperatury
 ## Jak działa aplikacja?
 
 Program symuluje monitoring temperatury w trzech pomieszczeniach: Piwnica (C01), Kuchnia (C02) i Korytarz (C03).
